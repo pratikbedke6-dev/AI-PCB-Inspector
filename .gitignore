@@ -1,0 +1,18 @@
+# Trained model weights
+*.pt
+
+# Dataset
+pcb_dataset/
+DeepPCB/
+
+# Generated inspection files
+reports/
+output_images/
+input_images/
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Private credentials
+.env
